@@ -262,7 +262,7 @@ function renderRound() {
   humanBtn.classList.remove("is-selected");
   aiBtn.classList.remove("is-selected");
 
-  renderStats();
+  render();
 }
 
 function renderMedia(round) {
@@ -411,7 +411,7 @@ function finishGame() {
   document.getElementById("btn-human").disabled = true;
   document.getElementById("btn-ai").disabled = true;
 
-  renderStats();
+  render();
 }
 
 function startTimer() {
