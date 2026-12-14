@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Timed browser quiz game testing your ability to distinguish Human vs. AI artifacts across SVG visuals, prose, code snippets, and synthesized Web Audio." />
     <title>Human vs AI Detector</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ccircle cx='24' cy='32' r='11' fill='%2306b6d4'/%3E%3Ccircle cx='40' cy='32' r='11' fill='%237c3aed' opacity='0.9'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -23,8 +25,8 @@
 
         <div class="player-card">
           <label for="player-name">Alias</label>
-          <input id="player-name" maxlength="16" value="Player" />
-          <button id="start-over-btn" class="secondary-btn">Reset</button>
+          <input id="player-name" name="playerName" maxlength="16" value="Player" />
+          <button id="start-over-btn" type="button" class="secondary-btn">Reset</button>
         </div>
       </header>
 
@@ -76,13 +78,13 @@
           </p>
 
           <div class="choice-group">
-            <button id="btn-human" class="choice-btn">Human</button>
-            <button id="btn-ai" class="choice-btn">AI</button>
+            <button id="btn-human" type="button" class="choice-btn">Human</button>
+            <button id="btn-ai" type="button" class="choice-btn">AI</button>
           </div>
 
           <div class="control-row">
-            <button id="next-btn" class="secondary-btn hidden">Next Round</button>
-            <button id="play-voice-btn" class="ghost-btn hidden">Play sample</button>
+            <button id="next-btn" type="button" class="secondary-btn hidden">Next Round</button>
+            <button id="play-voice-btn" type="button" class="ghost-btn hidden">Play sample</button>
           </div>
 
           <div id="feedback-panel" class="feedback-panel hidden"></div>

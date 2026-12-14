@@ -163,6 +163,7 @@ input {
 }
 
 .panel {
+  min-width: 0;
   border-radius: 24px;
   padding: 22px;
 }

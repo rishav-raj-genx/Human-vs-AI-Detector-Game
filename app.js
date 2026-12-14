@@ -482,7 +482,8 @@ function saveLeaderboardEntry() {
 
 function loadLeaderboard() {
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    return Array.isArray(parsed) ? parsed : [];
   } catch (error) {
     return [];
   }
@@ -534,7 +535,11 @@ function playVoiceClip(round) {
     elapsed += duration;
   });
 
-  setTimeout(() => ctx.close(), 1400);
+  setTimeout(() => {
+    if (ctx.state !== "closed") {
+      ctx.close().catch(() => {});
+    }
+  }, 1400);
 }
 
 function shuffle(array) {
